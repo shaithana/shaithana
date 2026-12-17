@@ -29,5 +29,5 @@ Write to me on [LinkedIn](https://www.linkedin.com/in/giovannidigregorio/).
 
 Notes from building real products with AI: architecture, trade-offs, what works and what doesn't.
 
-- Latest: [How We Rebuilt Dishup AI-First](https://www.linkedin.com/pulse/how-we-rebuilt-dishup-ai-first-giovanni-di-gregorio-wskxf/), on rebuilding Dishup with agents: development maybe thirty times faster, and safer than before
+- Latest: [The File That Matters More Than the Code](https://www.linkedin.com/pulse/file-matters-more-than-code-giovanni-di-gregorio-y1gef/), on the project rules agents read before they start working, with four real ones from Dishup
 - Substack: [Senza mani](https://giovannidigregorio.substack.com)
