@@ -29,5 +29,5 @@ Write to me on [LinkedIn](https://www.linkedin.com/in/giovannidigregorio/).
 
 Notes from building real products with AI: architecture, trade-offs, what works and what doesn't.
 
-- Latest: [The File That Matters More Than the Code](https://www.linkedin.com/pulse/file-matters-more-than-code-giovanni-di-gregorio-y1gef/), on the project rules agents read before they start working, with four real ones from Dishup
+- Latest: [Finis: A Native App, Built Solo](https://www.linkedin.com/pulse/finis-native-app-built-solo-giovanni-di-gregorio-nafle/), on what agents did well and less well in one month from idea to the App Store
 - Substack: [Senza mani](https://giovannidigregorio.substack.com)
