@@ -7,7 +7,7 @@ Today I work AI-first: agents write the code, I decide what to build, how, and w
 
 - **[Dishup](https://dishup.io)**: co-founder, CTO and systems architect.
   The operating system for restaurants: menu, orders, kitchen and payments in one platform, rebuilt in 2025 on an AI-first model.
-  1.8M+ orders a month, 99.9% uptime, hosted in the EU.
+  99.9% uptime, hosted in the EU.
 - **[Finis](https://getfinis.com)**: the app for writing your book on Mac and iPad.
   Native in SwiftUI, with Virgil, an AI editorial assistant that works only when you ask. Every book is a folder of plain Markdown files.
   Designed and built on my own.
